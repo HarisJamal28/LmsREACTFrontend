@@ -1,0 +1,328 @@
+@use "variables" as *;
+
+
+
+.deals-page {
+
+
+    width:100%;
+
+    font-family:$font-primary;
+
+    padding:$space-6 0;
+
+
+
+
+    // ======================
+    // DEAL HEADER
+    // ======================
+
+
+    .deals-header {
+
+
+        margin-bottom:$space-10;
+
+
+
+        h1 {
+
+
+            font-family:$font-logo;
+
+            font-size:$font-3xl;
+
+            color:$text-primary;
+
+            margin-bottom:$space-3;
+
+
+        }
+
+
+
+
+        p {
+
+
+            color:$text-secondary;
+
+            font-size:$font-md;
+
+
+        }
+
+
+    }
+
+
+
+
+
+
+
+
+
+    // ======================
+    // DEAL SECTION
+    // ======================
+
+
+    .deal-section {
+
+
+        margin-bottom:$space-12;
+
+
+
+
+
+        h2 {
+
+
+            font-family:$font-logo;
+
+            font-size:$font-xl;
+
+            font-weight:$weight-semibold;
+
+            color:$text-primary;
+
+
+            margin-bottom:$space-6;
+
+
+
+            display:flex;
+
+            align-items:center;
+
+            gap:$space-2;
+
+
+        }
+
+
+
+
+
+
+
+
+
+        // ======================
+        // PRODUCT GRID
+        // ======================
+
+
+        .deal-grid {
+
+
+
+            display:grid;
+
+
+
+            /*
+                Prevents single cards
+                from stretching full width
+            */
+
+
+            grid-template-columns:
+            repeat(
+                auto-fill,
+                minmax(250px,280px)
+            );
+
+
+
+            gap:$space-6;
+
+
+
+            justify-content:start;
+
+
+
+        }
+
+
+
+
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+    // ======================
+    // EMPTY STATE
+    // ======================
+
+
+    .no-deals {
+
+
+        text-align:center;
+
+        padding:$space-10;
+
+
+        color:$text-muted;
+
+
+    }
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+// ======================
+// PRODUCT CARD CONTROL
+// ======================
+
+
+.deal-grid {
+
+
+    .product-card {
+
+
+        width:100%;
+
+        max-width:280px;
+
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+
+
+// ======================
+// RESPONSIVE
+// ======================
+
+
+
+@media(max-width:$tablet){
+
+
+
+    .deals-page {
+
+
+        padding:$space-4 0;
+
+
+    }
+
+
+
+    .deal-grid {
+
+
+        grid-template-columns:
+        repeat(
+            auto-fill,
+            minmax(220px,1fr)
+        );
+
+
+
+        .product-card {
+
+
+            max-width:none;
+
+
+        }
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+@media(max-width:$mobile){
+
+
+
+    .deal-section {
+
+
+
+        h2 {
+
+
+            font-size:$font-lg;
+
+
+        }
+
+
+
+    }
+
+
+
+
+
+    .deal-grid {
+
+
+        grid-template-columns:1fr;
+
+
+
+        .product-card {
+
+
+            max-width:100%;
+
+
+        }
+
+
+    }
+
+
+
+}

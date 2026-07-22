@@ -1,0 +1,112 @@
+@use "variables" as *;
+@use "config" as *;
+@use "mixins" as *;
+
+.content-area{
+    // border: 2px solid blue;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: rgba(233, 233, 233, 0.212);
+    flex: 1;
+
+    // border: 2px solid green;
+    .page-content{
+        // border: 2px solid green;
+        width: 90%;
+        max-width: 90%;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        flex-direction: column;
+        background-color: transparent;
+        flex: 1;
+        // border-radius: 5%;
+            border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+        padding: $space-6;
+
+        overflow-y: scroll;
+        overflow-x: hidden;
+        &::-webkit-scrollbar {
+            width: 8px;
+        }
+    }
+}
+
+.search-bar {
+
+    width: 50%;
+    max-width: $container-width;
+
+    display: flex;
+    align-items: center;
+
+    background-color: $surface;
+
+    border: 1px solid $border-color;
+
+
+    border-radius: $radius-lg;
+
+    padding: $space-3 $space-5;
+
+    margin-bottom: $space-6;
+
+    transition: $transition-normal;
+    margin-top: $space-6;
+
+    svg {
+        color: $text-muted;
+
+        font-size: $font-lg;
+
+        margin-right: $space-3;
+
+        flex-shrink: 0;
+    }
+
+
+    input {
+
+        width: 100%;
+
+        border: none;
+
+        outline: none;
+
+        background: transparent;
+
+        font-family: $font-primary;
+
+        font-size: $font-md;
+
+        font-weight: $weight-normal;
+
+        color: $text-primary;
+
+
+        &::placeholder {
+            color: $text-muted;
+        }
+
+    }
+
+
+    &:focus-within {
+
+        border-color: $primary;
+
+        box-shadow: 0 0 0 3px rgba($primary, 0.15);
+
+    }
+
+
+    &:hover {
+
+        border-color: $gray-300;
+
+    }
+
+}

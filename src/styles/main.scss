@@ -1,0 +1,28 @@
+@use "variables" as *;
+@use "config" as *;
+@use "mixins" as *;
+
+@use "navbar";
+
+
+
+.app-layout{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    .main-container{
+        display: flex;
+        flex-direction: row;
+        flex: 1;
+
+    // border: 2px solid blue;
+    overflow-y: hidden;
+
+
+
+        .content-area{
+
+        }
+    }
+}

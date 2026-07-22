@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+// ========================================
+// Colors
+// ========================================
+
+// Brand Colors
+$primary: #2563eb;
+$primary-dark: #1d4ed8;
+$primary-light: #60a5fa;
+
+$secondary: #7c3aed;
+$secondary-dark: #6d28d9;
+
+// Status Colors
+$success: #16a34a;
+$danger: #dc2626;
+$warning: #f59e0b;
+$info: #0891b2;
+
+
+// Neutral Colors
+$white: #ffffff;
+$black: #000000;
+
+$gray-50: #f9fafb;
+$gray-100: #f3f4f6;
+$gray-200: #e5e7eb;
+$gray-300: #d1d5db;
+$gray-400: #9ca3af;
+$gray-500: #6b7280;
+$gray-600: #4b5563;
+$gray-700: #374151;
+$gray-800: #1f2937;
+$gray-900: #111827;
+
+
+// Backgrounds
+$background: $gray-50;
+$surface: $white;
+
+
+// Text
+$text-primary: $gray-900;
+$text-secondary: $gray-600;
+$text-muted: $gray-400;
+
+
+// Borders
+$border-color: $gray-200;
+
+
+
+// ========================================
+// Typography
+// ========================================
+
+// Google Fonts
+$font-primary: "Inter", sans-serif;
+$font-logo: "Poppins", sans-serif;
+
+
+// Font Sizes
+$font-xs: 0.75rem;      // 12px
+$font-sm: 0.875rem;     // 14px
+$font-md: 1rem;         // 16px
+$font-lg: 1.125rem;     // 18px
+$font-xl: 1.25rem;      // 20px
+$font-2xl: 1.5rem;      // 24px
+$font-3xl: 2rem;        // 32px
+$font-4xl: 2.5rem;      // 40px
+
+
+// Font Weights
+$weight-light: 300;
+$weight-normal: 400;
+$weight-medium: 500;
+$weight-semibold: 600;
+$weight-bold: 700;
+
+
+
+// ========================================
+// Spacing
+// ========================================
+
+$space-1: 0.25rem;   // 4px
+$space-2: 0.5rem;    // 8px
+$space-3: 0.75rem;   // 12px
+$space-4: 1rem;      // 16px
+$space-5: 1.25rem;   // 20px
+$space-6: 1.5rem;    // 24px
+$space-8: 2rem;      // 32px
+$space-10: 2.5rem;   // 40px
+$space-12: 3rem;     // 48px
+$space-16: 4rem;     // 64px
+
+
+
+// ========================================
+// Border Radius
+// ========================================
+
+$radius-sm: 6px;
+$radius-md: 10px;
+$radius-lg: 16px;
+$radius-xl: 24px;
+$radius-full: 9999px;
+
+
+
+// ========================================
+// Shadows
+// ========================================
+
+$shadow-sm:
+0 1px 2px rgba(0,0,0,0.05);
+
+$shadow-md:
+0 4px 6px rgba(0,0,0,0.1);
+
+$shadow-lg:
+0 10px 20px rgba(0,0,0,0.12);
+
+
+
+// ========================================
+// Transitions
+// ========================================
+
+$transition-fast: 0.15s ease;
+
+$transition-normal: 0.3s ease;
+
+$transition-slow: 0.5s ease;
+
+
+
+// ========================================
+// Layout
+// ========================================
+
+$navbar-height: 70px;
+
+$sidebar-width: 260px;
+
+$container-width: 1280px;
+
+
+
+// ========================================
+// Breakpoints
+// ========================================
+
+$mobile: 576px;
+
+$tablet: 768px;
+
+$laptop: 1024px;
+
+$desktop: 1280px;
+
+
+
+// ========================================
+// Z Index
+// ========================================
+
+$z-navbar: 1000;
+
+$z-sidebar: 900;
+
+$z-modal: 2000;
+
+$z-tooltip: 3000;

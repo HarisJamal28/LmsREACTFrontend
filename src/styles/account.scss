@@ -1,0 +1,747 @@
+@use "variables" as *;
+
+
+
+.account-page {
+
+
+    min-height: calc(100vh - $navbar-height);
+
+    width:100%;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-start;
+
+
+    font-family:$font-primary;
+
+
+}
+
+
+
+
+
+
+.account-container {
+
+
+    width:100%;
+
+    max-width:1300px;
+
+
+    min-height:450px;
+
+
+    display:grid;
+
+
+    grid-template-columns:1fr 1fr;
+
+
+
+    background:$surface;
+
+
+    border-radius:$radius-xl;
+
+
+    overflow:hidden;
+
+
+    box-shadow:$shadow-lg;
+
+
+}
+
+
+
+
+
+
+
+
+// =================================
+// LEFT SIDE BANNER
+// =================================
+
+
+.account-banner {
+
+
+    background:$primary;
+
+
+    color:$white;
+
+
+    padding:$space-8;
+
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    justify-content:center;
+
+
+
+
+
+    h1 {
+
+
+        font-family:$font-logo;
+
+
+        font-size:$font-3xl;
+
+
+        font-weight:$weight-bold;
+
+
+        margin-bottom:$space-3;
+
+
+    }
+
+
+
+
+
+    p {
+
+
+        font-size:$font-sm;
+
+
+        line-height:1.6;
+
+
+        opacity:.9;
+
+
+        margin-bottom:$space-6;
+
+
+        max-width:400px;
+
+
+    }
+
+
+
+
+
+
+
+
+    .features {
+
+
+        display:flex;
+
+
+        flex-direction:column;
+
+
+        gap:$space-3;
+
+
+        margin-bottom:$space-6;
+
+
+        font-size:$font-sm;
+
+
+    }
+
+
+
+
+
+
+
+
+
+    .google-btn {
+
+
+
+        display:flex;
+
+
+        align-items:center;
+
+
+        justify-content:center;
+
+
+
+        gap:$space-3;
+
+
+
+        padding:$space-2 $space-4;
+
+
+
+        border:none;
+
+
+        border-radius:$radius-md;
+
+
+
+        background:$white;
+
+
+        color:$text-primary;
+
+
+
+        font-size:$font-sm;
+
+
+
+        font-weight:$weight-semibold;
+
+
+
+        cursor:pointer;
+
+
+
+        transition:$transition-normal;
+
+
+
+
+
+        span {
+
+
+            font-size:$font-lg;
+
+
+            font-weight:bold;
+
+
+        }
+
+
+
+
+
+        &:hover {
+
+
+            transform:translateY(-2px);
+
+
+        }
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+
+// =================================
+// RIGHT SIDE FORM
+// =================================
+
+
+.account-form {
+
+
+
+    padding:$space-8;
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    justify-content:flex-start;
+
+
+
+}
+
+
+
+
+
+
+
+
+
+// =================================
+// LOGIN SIGNUP SWITCH
+// =================================
+
+
+
+.switch {
+
+
+    display:flex;
+
+
+
+    background:$gray-100;
+
+
+
+    padding:4px;
+
+
+
+    border-radius:$radius-full;
+
+
+
+    margin-bottom:$space-6;
+
+
+
+
+
+    button {
+
+
+
+        flex:1;
+
+
+
+        border:none;
+
+
+        background:none;
+
+
+
+        padding:$space-2;
+
+
+
+        cursor:pointer;
+
+
+
+        border-radius:$radius-full;
+
+
+
+        font-size:$font-sm;
+
+
+
+        font-weight:$weight-semibold;
+
+
+
+
+
+        transition:$transition-normal;
+
+
+
+
+
+
+        &.active {
+
+
+
+            background:$white;
+
+
+
+            color:$primary;
+
+
+
+            box-shadow:$shadow-sm;
+
+
+
+        }
+
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+// =================================
+// FORM
+// =================================
+
+
+
+.form {
+
+
+
+    h2 {
+
+
+
+        font-family:$font-logo;
+
+
+
+        font-size:$font-2xl;
+
+
+
+        font-weight:$weight-semibold;
+
+
+
+        margin-bottom:$space-5;
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+
+.input-group {
+
+
+
+    display:flex;
+
+
+
+    align-items:center;
+
+
+
+    gap:$space-3;
+
+
+
+    border:1px solid $border-color;
+
+
+
+    padding:$space-2 $space-3;
+
+
+
+    border-radius:$radius-md;
+
+
+
+    margin-bottom:$space-3;
+
+
+
+
+
+    transition:$transition-normal;
+
+
+
+
+
+
+    &:focus-within {
+
+
+        border-color:$primary;
+
+
+        box-shadow:0 0 0 3px rgba($primary,0.1);
+
+
+    }
+
+
+
+
+
+
+    svg {
+
+
+        color:$text-muted;
+
+
+        font-size:$font-md;
+
+
+    }
+
+
+
+
+
+
+
+    input {
+
+
+
+        width:100%;
+
+
+
+        border:none;
+
+
+
+        outline:none;
+
+
+
+        font-family:$font-primary;
+
+
+
+        font-size:$font-sm;
+
+
+
+        background:transparent;
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+
+.two-columns {
+
+
+
+    display:grid;
+
+
+
+    grid-template-columns:1fr 1fr;
+
+
+
+    gap:$space-3;
+
+
+
+}
+
+
+
+
+
+
+
+
+
+// =================================
+// SUBMIT BUTTON
+// =================================
+
+
+
+.submit-btn {
+
+
+
+    width:100%;
+
+
+
+    padding:$space-2 $space-4;
+
+
+
+    margin-top:$space-3;
+
+
+
+    border:none;
+
+
+
+    border-radius:$radius-md;
+
+
+
+    background:$primary;
+
+
+
+    color:$white;
+
+
+
+    font-size:$font-sm;
+
+
+
+    font-weight:$weight-semibold;
+
+
+
+    cursor:pointer;
+
+
+
+    transition:$transition-normal;
+
+
+
+
+
+
+    &:hover {
+
+
+        background:$primary-dark;
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+// =================================
+// RESPONSIVE
+// =================================
+
+
+
+@media(max-width:$tablet){
+
+
+
+    .account-container {
+
+
+
+        grid-template-columns:1fr;
+
+
+
+        max-width:600px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .account-banner {
+
+
+
+        display:none;
+
+
+    }
+
+
+
+
+
+
+
+    .account-form {
+
+
+
+        padding:$space-6;
+
+
+    }
+
+
+
+
+
+
+
+    .two-columns {
+
+
+
+        grid-template-columns:1fr;
+
+
+    }
+
+
+
+}
