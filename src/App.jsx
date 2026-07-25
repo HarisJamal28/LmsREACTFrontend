@@ -22,7 +22,7 @@ function App() {
 
   return (
 
-    <BrowserRouter basename="/EcommerceREACTFrontend">
+    <BrowserRouter basename="/LmsREACTFrontend">
 
 
       <ScrollToTop />

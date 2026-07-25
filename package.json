@@ -1,8 +1,8 @@
 {
-  "name": "ecommerce",
+  "name": "learning_management_system",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://HarisJamal28.github.io/EcommerceREACTFrontend",
+  "homepage": "https://HarisJamal28.github.io/LmsREACTFrontend",
   "type": "module",
 "scripts": {
 
