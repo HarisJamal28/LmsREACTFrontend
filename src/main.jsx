@@ -12,17 +12,7 @@ import "./styles/main.scss";
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <UserProvider>
-      <SearchProvider>
-        <WishlistProvider>
-          <CartProvider>
-      <OrderProvider>
-      
       <App/>
-      
-      </OrderProvider>
-      </CartProvider>
-      </WishlistProvider>
-      </SearchProvider>
       </UserProvider>
   </StrictMode>,
 )
